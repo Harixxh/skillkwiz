@@ -2,8 +2,10 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 
 export default function LoginSection() {
+  const router = useRouter();
   const [isSignUp, setIsSignUp] = useState(false);
   const [submittedMessage, setSubmittedMessage] = useState<string | null>(null);
 
@@ -11,9 +13,12 @@ export default function LoginSection() {
     e.preventDefault();
     setSubmittedMessage(
       isSignUp
-        ? "Account created! Please check your email to verify your SkillKwiz account."
-        : "Signed in successfully!"
+        ? "Account created! Redirecting to SkillKwiz Services..."
+        : "Signed in! Redirecting to SkillKwiz Services..."
     );
+    setTimeout(() => {
+      router.push("/services");
+    }, 600);
   };
 
   return (

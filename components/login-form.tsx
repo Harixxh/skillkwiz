@@ -126,10 +126,14 @@ export default function LoginForm({ onLogin }: LoginFormProps) {
         {/* Sign Up Link */}
         <div className="text-center mt-4">
           <p className="text-gray-300">
-            Don't have an account?{" "}
-            <a href="#" className="text-blue-400 hover:text-blue-300">
+            Don&apos;t have an account?{" "}
+            <button
+              type="button"
+              onClick={() => onLogin(userType)}
+              className="text-blue-400 hover:text-blue-300 font-medium hover:underline"
+            >
               Sign Up
-            </a>
+            </button>
           </p>
         </div>
       </form>
