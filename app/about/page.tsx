@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Play } from "lucide-react";
+import VideoPlayer from "@/components/video-player";
 
 export default function AboutPage() {
   return (
@@ -210,21 +210,8 @@ export default function AboutPage() {
 
       {/* Video Section */}
       <section className="w-full bg-white py-12">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="relative rounded-lg overflow-hidden shadow-lg bg-black">
-            <video
-              className="w-full h-auto rounded-lg"
-              controls
-              preload="metadata"
-              playsInline
-            >
-              <source
-                src="/images/aboutpage/about_video.mp4#t=0.1"
-                type="video/mp4"
-              />
-              Your browser does not support the video tag.
-            </video>
-          </div>
+        <div className="max-w-5xl mx-auto px-6">
+          <VideoPlayer src="/images/aboutpage/about_video.mp4" />
         </div>
       </section>
     </>
