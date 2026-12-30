@@ -18,25 +18,29 @@ export default function LetterCarousel() {
     {
       letters: ["S", "K", "I", "L", "L"],
       title: "Skill Assessment",
-      description: "Evaluate your knowledge with our comprehensive skill tests",
+      description:
+        "Evaluate your knowledge with authenticated skill tests built to quantify capabilities with integrity, trust, and accuracy.",
       backgroundImage: "/images/homepage/Carousel/Drivers License.jpg",
     },
     {
       letters: ["Q", "U", "I", "Z"],
-      title: "Quiz Excellence",
-      description: "Interactive quizzes designed by industry experts",
+      title: "SkillKwiz Excellence",
+      description:
+        "Our testing is done in secure content-aware environments with multi-layered identity verification validated throughout the test.",
       backgroundImage: "/images/homepage/Carousel/Pick - Laptop.jpg",
     },
     {
       letters: ["L", "E", "A", "R", "N"],
-      title: "Learning Journey",
-      description: "Continuous improvement through personalized feedback",
+      title: "The World's Largest Skill Assessment Library",
+      description:
+        "Access our extensive library of skill assessments covering technical, professional, and soft skills for comprehensive candidate evaluation.",
       backgroundImage: "/images/homepage/Carousel/Secure Center.jpg",
     },
     {
       letters: ["H", "I", "R", "E"],
       title: "Hiring Simplified",
-      description: "Connect verified skills with the right opportunities",
+      description:
+        "Connect verified skills with the right opportunities and get instant access to verified reports—eliminating lengthy technical interviews.",
       backgroundImage: "/images/homepage/Carousel/Skill Library.jpg",
     },
   ];
